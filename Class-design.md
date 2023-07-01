@@ -1,5 +1,5 @@
 # Entity classes
-First of all the entity classes that are going to be saved in the database are going to be defined
+The entities of the application are described below
 
 ## News
 
@@ -11,7 +11,8 @@ Classes representing the resources of the news agency.
 ## Users
 
 Class representing the type of users currently using the system
-Users are differentiated solely by the 'type' enum.
+
+**Users are differentiated solely by the 'type' enum.**
 
 The discrimination of functions between users is done at the authentication layer.
 Depending on the value of the 'type' enum ( e.g. Journalist ) a user receives a Role based JWT token
