@@ -1,5 +1,5 @@
 # Entity classes
-First of all will define the entity classes that are going to be saved in the database
+First of all the entity classes that are going to be saved in the database are going to be defined
 
 ## News classes
 Classes representing the resources of the news agency.
