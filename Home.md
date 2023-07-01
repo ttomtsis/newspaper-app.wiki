@@ -8,6 +8,8 @@ In this page, the topic of the project's implementation is going to be thoroughl
 
 ## Users, Roles
 
+## Context
+
 ## Requirements
 
 ### Functional
