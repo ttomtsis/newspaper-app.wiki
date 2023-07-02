@@ -5,7 +5,7 @@ The wiki contains the full documentation of the project and information on it's 
 
 Currently due to time constraints only a small subset of the documentation is uploaded on GitHub
 
-**Development Process**
+## **Development Process**
 * The project has been through a requirements specification stage and is currently on the design and implementation stage.
 * Core functionality is added incrementally, for each new feature an issue with the 'feature' label is opened
 where the functionality is further discussed
@@ -15,14 +15,14 @@ have already been completed thus they will be absent.
 * Parent milestones track the completion of child milestones ( through feature labels ) which in turn track
 the implementation of new features and core functionality
 
-**Parent Milestone**
+### **Parent Milestone**
 * Milestones associated with a specific phase of the SDLC e.g. Validation
 * Are related to Issues with the 'feature' label as discussed above
 
-**Milestone**
+### **Milestone**
 * Can be related to any issue, serves to add time-constraints in the implementation
  
-**Feature Issues**
+### **Feature Issues**
 * New functionality is discussed in issues with the 'feature' label
 * These issues serve as parent issues for that feature and track the
 general progress/problems towards the implementation of the feature
