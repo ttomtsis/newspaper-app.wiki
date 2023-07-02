@@ -1,3 +1,4 @@
+# Welcome
 Welcome to the newspaper-app wiki!
 
 The wiki contains the full documentation of the project and information on it's development process
@@ -27,7 +28,7 @@ the implementation of new features and core functionality
 general progress/problems towards the implementation of the feature
 * Usually associated with a parent milestone
 
-## Introduction
+# Introduction
 
 
 ## Resources
