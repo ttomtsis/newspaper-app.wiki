@@ -1,5 +1,5 @@
 # Entity classes
-The entities of the application, used to describe resources and users
+The entities of the application, used to describe news resources and users
 
 ## News
 
@@ -22,3 +22,10 @@ that will enable him to access the corresponding Endpoints that provide the user
 Below is an ER diagram to further explain the core entity design
 
 ![ER Diagram](https://github.com/ttomtsis/newspaper-app/assets/101430953/884276c0-b262-4aa4-90d2-e8b48ce009a7)
+
+# Resource representation classes
+
+Resources are represented and linked following the HATEOAS approach 
+
+![Representation Classes ( models )](https://github.com/ttomtsis/newspaper-app/assets/101430953/d4f62900-a150-406c-b0f7-67a4cf243f8f)
+
