@@ -33,9 +33,19 @@ general progress/problems towards the implementation of the feature
 
 ## Resources
 
+### Story
+### Comment
+### Topic
+
 ## Users, Roles
 
+### Visitors
+### Journalists
+### Curators
+
 ## Context
+
+![Context Diagram](https://github.com/ttomtsis/newspaper-app/assets/101430953/c4825728-7212-427a-9aff-8180e9f7f04a)
 
 ## Requirements
 
