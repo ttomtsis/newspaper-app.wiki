@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the newspaper-app wiki!
 
-The wiki contains the full documentation of the project and information on it's development process
+The wiki contains the full documentation of the project and information about the development process
 
 Currently due to time constraints only a small subset of the documentation is uploaded on GitHub
 
