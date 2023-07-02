@@ -35,4 +35,5 @@ Resources are represented and linked following the HATEOAS approach
 
 # REST Controllers
 
+![REST Controller Classes](https://github.com/ttomtsis/newspaper-app/assets/101430953/9c160967-0fec-4c56-a377-9f5537e5ce90)
 
