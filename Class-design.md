@@ -27,5 +27,12 @@ Below is an ER diagram to further explain the core entity design
 
 Resources are represented and linked following the HATEOAS approach 
 
+## Representation Models
+
 ![Representation Classes ( models )](https://github.com/ttomtsis/newspaper-app/assets/101430953/d4f62900-a150-406c-b0f7-67a4cf243f8f)
+
+## Representation Model Assemblers
+
+# REST Controllers
+
 
