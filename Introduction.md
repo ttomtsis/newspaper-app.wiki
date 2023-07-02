@@ -14,6 +14,8 @@ with a 'parent milestone'. As stated above the SDLC phases of requirements speci
 have already been completed thus they will be absent.
 * Parent milestones track the completion of child milestones ( through feature labels ) which in turn track
 the implementation of new features and core functionality
+* Pinned Issues represent the issues that are currently being worked. Issue priority comes follows 'left to right' higher precedence.
+Usually one Issue will be pinned to represent the current workload
 
 ### **Parent Milestone**
 * Milestones associated with a specific phase of the SDLC e.g. Validation
