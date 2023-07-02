@@ -5,11 +5,12 @@ The wiki contains the full documentation of the project and information on it's 
 Currently due to time constraints only a small subset of the documentation is uploaded on GitHub
 
 **Development Process**
-* The project has been through a requirements specification stage and is currently on the design stage.
+* The project has been through a requirements specification stage and is currently on the design and implementation stage.
 * Core functionality is added incrementally, for each new feature an issue with the 'feature' label is opened
 where the functionality is further discussed
 * Development follows a simple plan-driven method, where each fundamental software development process is associated
-with a 'parent milestone'.
+with a 'parent milestone'. As stated above the SDLC phases of requirements specification and the design stage of the design and implementation phase
+have already been completed thus they will be absent.
 * Parent milestones track the completion of child milestones ( through feature labels ) which in turn track
 the implementation of new features and core functionality
 
