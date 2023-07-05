@@ -21,7 +21,7 @@ that will enable him to access the corresponding Endpoints that provide the user
 
 Below is an ER diagram to further explain the core entity design
 
-![ER Diagram](https://github.com/ttomtsis/newspaper-app/assets/101430953/884276c0-b262-4aa4-90d2-e8b48ce009a7)
+![ER Diagram](https://github.com/ttomtsis/newspaper-app/assets/101430953/3e0ba2c3-0bb5-4b30-be01-44a763396381)
 
 # Resource representation classes
 
